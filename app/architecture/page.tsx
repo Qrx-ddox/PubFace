@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import { PageHead } from "@/components/Chrome";
+import {
+  DiagramPlate,
+  OnChainDiamond,
+  RequestPath,
+} from "@/components/Diagrams";
 import { Matrix } from "@/components/Spec";
 import { STANDARDS } from "@/lib/systems";
 
@@ -67,6 +72,17 @@ export default function ArchitecturePage() {
         title="Architecture"
         lead="Four themes. One rule: encryption, policy, execution, and operations are designed together or they are not designed. Below is composition, not a brochure."
       />
+
+      <section className="border-b border-line">
+        <div className="mx-auto max-w-6xl space-y-10 px-5 py-12 md:px-8">
+          <DiagramPlate id="MAP-A" title="Request path">
+            <RequestPath />
+          </DiagramPlate>
+          <DiagramPlate id="MAP-C" title="On-chain diamond">
+            <OnChainDiamond />
+          </DiagramPlate>
+        </div>
+      </section>
 
       <section className="border-b border-line">
         <div className="mx-auto max-w-6xl px-5 py-10 md:px-8">

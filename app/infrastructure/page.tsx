@@ -16,6 +16,36 @@ export default function InfrastructurePage() {
         title="Infrastructure"
         lead="Five named systems. Each has a function, a refusal list, and operating prerequisites. This is the public contract of the platform — not a yield, not a facility term sheet."
       />
+
+      <section className="border-b border-line">
+        <div className="mx-auto max-w-6xl px-5 py-8 md:px-8">
+          <p className="kicker">Index</p>
+          <ol className="mt-5">
+            {SYSTEMS.map((sys, i) => (
+              <li key={sys.id} className="border-t border-line last:border-b">
+                <a
+                  href={`#${sys.id.toLowerCase()}`}
+                  className="grid items-baseline gap-2 py-4 no-underline hover:text-ivory md:grid-cols-12"
+                >
+                  <span className="font-mono text-[11px] tracking-[0.2em] text-gold md:col-span-1">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-mono text-[13px] tracking-[0.16em] text-ivory md:col-span-2">
+                    {sys.id}
+                  </span>
+                  <span className="display text-xl leading-none text-ivory md:col-span-4">
+                    {sys.name}
+                  </span>
+                  <span className="text-[13px] leading-6 text-ivory-dim md:col-span-5">
+                    {sys.fn}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {SYSTEMS.map((sys) => (
         <SpecBlock
           key={sys.id}
@@ -27,6 +57,7 @@ export default function InfrastructurePage() {
           requires={sys.requires}
         />
       ))}
+
       <section className="border-b border-line">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-12 md:px-8">
           <div className="md:col-span-4">

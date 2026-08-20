@@ -36,30 +36,35 @@ export default function ContactPage() {
       />
       <section>
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
-          <Matrix rows={ROWS} />
-          <div className="mt-12 grid gap-8 border-t border-line pt-10 md:grid-cols-2">
-            <div>
+          <div className="grid gap-px bg-line md:grid-cols-2">
+            <div className="bg-ink p-8">
               <p className="font-mono text-[10px] tracking-[0.2em] text-gold uppercase">
                 General
               </p>
               <a
                 href="mailto:info@qorex.sh"
-                className="display mt-3 block text-4xl text-ivory no-underline hover:text-gold-2"
+                className="display mt-4 block text-4xl leading-none text-ivory no-underline hover:text-gold-2 md:text-5xl"
               >
                 info@qorex.sh
               </a>
             </div>
-            <div>
+            <div className="bg-ink p-8">
               <p className="font-mono text-[10px] tracking-[0.2em] text-gold uppercase">
                 Director
               </p>
               <a
                 href="mailto:d@qorex.sh"
-                className="display mt-3 block text-4xl text-ivory no-underline hover:text-gold-2"
+                className="display mt-4 block text-4xl leading-none text-ivory no-underline hover:text-gold-2 md:text-5xl"
               >
                 d@qorex.sh
               </a>
+              <p className="mt-4 font-mono text-[11px] tracking-[0.14em] text-ivory-mute uppercase">
+                Daniel Nielsen · Chicago
+              </p>
             </div>
+          </div>
+          <div className="mt-12">
+            <Matrix rows={ROWS} />
           </div>
         </div>
       </section>

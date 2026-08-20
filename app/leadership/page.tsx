@@ -38,7 +38,14 @@ export default function LeadershipPage() {
             Daniel Nielsen
           </p>
           <p className="mt-4 font-mono text-[12px] tracking-[0.14em] text-gold uppercase">
-            Director / Co-Founder &amp; CTO
+            Director / Co-Founder &amp; CTO · Chicago
+          </p>
+          <p className="mt-6 flex flex-wrap gap-x-5 gap-y-1 font-mono text-[11px] tracking-[0.2em] text-gold">
+            <span>SIGN</span>
+            <span>EXEC</span>
+            <span>CTRL</span>
+            <span>VAL</span>
+            <span>ATTEST</span>
           </p>
           <div className="mt-10">
             <Matrix rows={ROWS} />

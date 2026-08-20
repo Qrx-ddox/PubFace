@@ -5,6 +5,7 @@ const NAV = [
   { href: "/", label: "Index" },
   { href: "/infrastructure/", label: "Infrastructure" },
   { href: "/architecture/", label: "Architecture" },
+  { href: "/maps/", label: "Maps" },
   { href: "/leadership/", label: "Leadership" },
   { href: "/contact/", label: "Contact" },
 ] as const;
@@ -69,6 +70,15 @@ export function Shell({ children }: { children: ReactNode }) {
   );
 }
 
+export function PlateMark({ id }: { id: string }) {
+  return (
+    <div className="flex items-baseline justify-between gap-4">
+      <p className="kicker">Public · Profile · 2026</p>
+      <span className="font-mono text-[11px] tracking-[0.2em] text-gold">{id}</span>
+    </div>
+  );
+}
+
 export function PageHead({
   id,
   kicker,
@@ -83,11 +93,11 @@ export function PageHead({
   return (
     <div className="border-b border-line">
       <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
-        <p className="kicker">{kicker}</p>
-        <div className="mt-5 flex flex-wrap items-end justify-between gap-4">
-          <h1 className="display text-5xl leading-none text-ivory md:text-7xl">{title}</h1>
-          <span className="font-mono text-[11px] tracking-[0.2em] text-gold">{id}</span>
-        </div>
+        <PlateMark id={id} />
+        <p className="mt-6 font-mono text-[10px] tracking-[0.22em] text-ivory-mute uppercase">
+          {kicker}
+        </p>
+        <h1 className="display mt-4 text-5xl leading-none text-ivory md:text-7xl">{title}</h1>
         <p className="measure mt-8 text-[15px] leading-7 text-ivory-dim">{lead}</p>
       </div>
     </div>
